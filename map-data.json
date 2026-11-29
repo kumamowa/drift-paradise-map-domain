@@ -8142,8 +8142,8 @@
                 }
             },
             "apiRecord": {
-                "player": "equivalent",
-                "timeMs": 99662,
+                "player": "Кактус",
+                "timeMs": 99157,
                 "xp": 380
             }
         },
@@ -173882,6 +173882,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-11-29T08:01:46+00:00",
+    "metricsUpdatedAt": "2026-11-29T10:02:03+00:00",
     "loadingTips": []
 }
