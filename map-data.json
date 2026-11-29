@@ -6502,8 +6502,8 @@
                 }
             },
             "apiRecord": {
-                "player": "Cheburator",
-                "timeMs": 28207,
+                "player": "Игорян",
+                "timeMs": 27926,
                 "xp": 100
             }
         },
@@ -173882,6 +173882,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-11-29T02:01:11+00:00",
+    "metricsUpdatedAt": "2026-11-29T08:01:46+00:00",
     "loadingTips": []
 }
