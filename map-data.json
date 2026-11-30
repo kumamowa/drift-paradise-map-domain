@@ -8528,8 +8528,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "ky0to",
+                "timeMs": 44776,
                 "xp": 160
             }
         },
@@ -174308,6 +174308,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-11-30T02:01:11+00:00",
+    "metricsUpdatedAt": "2026-11-30T05:01:20+00:00",
     "loadingTips": []
 }
