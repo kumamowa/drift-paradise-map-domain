@@ -5132,8 +5132,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "Matt",
+                "timeMs": 45684,
                 "xp": 180
             }
         },
@@ -7008,8 +7008,8 @@
                 }
             },
             "apiRecord": {
-                "player": "OZZY",
-                "timeMs": 38695,
+                "player": "Matt",
+                "timeMs": 37502,
                 "xp": 140
             }
         },
@@ -174734,6 +174734,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-01T02:01:23+00:00",
+    "metricsUpdatedAt": "2026-12-01T05:02:05+00:00",
     "loadingTips": []
 }
