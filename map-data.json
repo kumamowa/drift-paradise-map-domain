@@ -4920,8 +4920,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "2O17",
+                "timeMs": 75151,
                 "xp": 260
             }
         },
@@ -6815,7 +6815,7 @@
             },
             "apiRecord": {
                 "player": "OZZY",
-                "timeMs": 26685,
+                "timeMs": 25600,
                 "xp": 100
             }
         },
@@ -7008,8 +7008,8 @@
                 }
             },
             "apiRecord": {
-                "player": "Matt",
-                "timeMs": 37502,
+                "player": "2O17",
+                "timeMs": 36562,
                 "xp": 140
             }
         },
@@ -174734,6 +174734,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-01T12:03:39+00:00",
+    "metricsUpdatedAt": "2026-12-01T23:05:50+00:00",
     "loadingTips": []
 }
