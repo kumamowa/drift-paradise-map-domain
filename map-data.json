@@ -8368,8 +8368,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "Игорян",
+                "timeMs": 50886,
                 "xp": 180
             }
         },
@@ -174734,6 +174734,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-01T06:02:22+00:00",
+    "metricsUpdatedAt": "2026-12-01T12:03:39+00:00",
     "loadingTips": []
 }
