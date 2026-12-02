@@ -6710,8 +6710,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "2O17",
+                "timeMs": 141406,
                 "xp": 520
             }
         },
@@ -9392,8 +9392,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "2O17",
+                "timeMs": 52465,
                 "xp": 200
             }
         },
@@ -174734,6 +174734,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-01T23:05:50+00:00",
+    "metricsUpdatedAt": "2026-12-02T00:06:06+00:00",
     "loadingTips": []
 }
