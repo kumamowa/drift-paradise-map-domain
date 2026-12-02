@@ -4852,8 +4852,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "freshik",
+                "timeMs": 89957,
                 "xp": 300
             }
         },
@@ -175160,6 +175160,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-02T02:01:12+00:00",
+    "metricsUpdatedAt": "2026-12-02T09:01:44+00:00",
     "loadingTips": []
 }
