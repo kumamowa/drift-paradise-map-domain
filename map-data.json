@@ -4760,8 +4760,8 @@
                 }
             },
             "apiRecord": {
-                "player": "xxY666isYeat",
-                "timeMs": 57597,
+                "player": "gatt0",
+                "timeMs": 55399,
                 "xp": 200
             }
         },
@@ -176012,6 +176012,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-04T02:01:11+00:00",
+    "metricsUpdatedAt": "2026-12-04T20:05:04+00:00",
     "loadingTips": []
 }
