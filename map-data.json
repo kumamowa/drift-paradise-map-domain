@@ -7594,8 +7594,8 @@
                 }
             },
             "apiRecord": {
-                "player": "OZZY",
-                "timeMs": 25600,
+                "player": "Voronov",
+                "timeMs": 25035,
                 "xp": 100
             }
         },
@@ -176864,6 +176864,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-06T07:01:59+00:00",
+    "metricsUpdatedAt": "2026-12-06T13:03:18+00:00",
     "loadingTips": []
 }
