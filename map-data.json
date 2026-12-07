@@ -5228,8 +5228,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "mihero",
+                "timeMs": 57830,
                 "xp": 200
             }
         },
@@ -177290,6 +177290,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-07T02:01:11+00:00",
+    "metricsUpdatedAt": "2026-12-07T05:01:49+00:00",
     "loadingTips": []
 }
