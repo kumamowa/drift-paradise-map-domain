@@ -5856,8 +5856,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "testosterone",
+                "timeMs": 68356,
                 "xp": 260
             }
         },
@@ -9304,8 +9304,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "testosterone",
+                "timeMs": 48327,
                 "xp": 180
             }
         },
@@ -10038,8 +10038,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "testosterone",
+                "timeMs": 66612,
                 "xp": 260
             }
         },
@@ -177290,6 +177290,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-07T11:03:21+00:00",
+    "metricsUpdatedAt": "2026-12-07T15:04:26+00:00",
     "loadingTips": []
 }
