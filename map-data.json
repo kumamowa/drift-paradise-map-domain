@@ -45,162 +45,318 @@
             "icon": 207,
             "color": "#71cb71",
             "dated": {
-                "date": "2026-12-06",
+                "date": "2026-12-07",
                 "marks": [
                     {
-                        "pinId": "api-pickup-2026-12-06-0",
+                        "pinId": "api-pickup-2026-12-07-0",
+                        "icon": 207,
+                        "color": "#ff1f1f"
+                    },
+                    {
+                        "pinId": "api-pickup-2026-12-07-1",
                         "icon": 679,
                         "color": "#7ac6ff"
                     },
                     {
-                        "pinId": "api-pickup-2026-12-06-1",
+                        "pinId": "api-pickup-2026-12-07-2",
+                        "icon": 207,
+                        "color": "#ff1f1f"
+                    },
+                    {
+                        "pinId": "api-pickup-2026-12-07-3",
                         "icon": 207,
                         "color": "#71cb71"
                     },
                     {
-                        "pinId": "api-pickup-2026-12-06-2",
+                        "pinId": "api-pickup-2026-12-07-4",
                         "icon": 207,
                         "color": "#ffd500"
                     },
                     {
-                        "pinId": "api-pickup-2026-12-06-3",
-                        "icon": 679,
-                        "color": "#7ac6ff"
-                    },
-                    {
-                        "pinId": "api-pickup-2026-12-06-4",
-                        "icon": 207,
-                        "color": "#71cb71"
-                    },
-                    {
-                        "pinId": "api-pickup-2026-12-06-5",
-                        "icon": 207,
-                        "color": "#71cb71"
-                    },
-                    {
-                        "pinId": "api-pickup-2026-12-06-6",
-                        "icon": 679,
-                        "color": "#7ac6ff"
-                    },
-                    {
-                        "pinId": "api-pickup-2026-12-06-7",
-                        "icon": 679,
-                        "color": "#7ac6ff"
-                    },
-                    {
-                        "pinId": "api-pickup-2026-12-06-8",
-                        "icon": 207,
-                        "color": "#71cb71"
-                    },
-                    {
-                        "pinId": "api-pickup-2026-12-06-9",
-                        "icon": 207,
-                        "color": "#71cb71"
-                    },
-                    {
-                        "pinId": "api-pickup-2026-12-06-10",
-                        "icon": 679,
-                        "color": "#7ac6ff"
-                    },
-                    {
-                        "pinId": "api-pickup-2026-12-06-11",
+                        "pinId": "api-pickup-2026-12-07-5",
                         "icon": 207,
                         "color": "#ffd500"
                     },
                     {
-                        "pinId": "api-pickup-2026-12-06-12",
+                        "pinId": "api-pickup-2026-12-07-6",
                         "icon": 207,
                         "color": "#71cb71"
                     },
                     {
-                        "pinId": "api-pickup-2026-12-06-13",
-                        "icon": 207,
-                        "color": "#71cb71"
+                        "pinId": "api-pickup-2026-12-07-7",
+                        "icon": 679,
+                        "color": "#7ac6ff"
                     },
                     {
-                        "pinId": "api-pickup-2026-12-06-14",
-                        "icon": 207,
-                        "color": "#71cb71"
-                    },
-                    {
-                        "pinId": "api-pickup-2026-12-06-15",
+                        "pinId": "api-pickup-2026-12-07-8",
                         "icon": 207,
                         "color": "#b35fb9"
                     },
                     {
-                        "pinId": "api-pickup-2026-12-06-16",
+                        "pinId": "api-pickup-2026-12-07-9",
                         "icon": 679,
                         "color": "#7ac6ff"
                     },
                     {
-                        "pinId": "api-pickup-2026-12-06-17",
+                        "pinId": "api-pickup-2026-12-07-10",
                         "icon": 207,
-                        "color": "#71cb71"
+                        "color": "#ffd500"
                     },
                     {
-                        "pinId": "api-pickup-2026-12-06-18",
+                        "pinId": "api-pickup-2026-12-07-11",
                         "icon": 207,
-                        "color": "#71cb71"
+                        "color": "#ffd500"
                     },
                     {
-                        "pinId": "api-pickup-2026-12-06-19",
-                        "icon": 207,
-                        "color": "#71cb71"
-                    },
-                    {
-                        "pinId": "api-pickup-2026-12-06-20",
-                        "icon": 207,
-                        "color": "#71cb71"
-                    },
-                    {
-                        "pinId": "api-pickup-2026-12-06-21",
+                        "pinId": "api-pickup-2026-12-07-12",
                         "icon": 679,
                         "color": "#7ac6ff"
                     },
                     {
-                        "pinId": "api-pickup-2026-12-06-22",
+                        "pinId": "api-pickup-2026-12-07-13",
                         "icon": 207,
                         "color": "#71cb71"
                     },
                     {
-                        "pinId": "api-pickup-2026-12-06-23",
+                        "pinId": "api-pickup-2026-12-07-14",
                         "icon": 207,
                         "color": "#ffd500"
                     },
                     {
-                        "pinId": "api-pickup-2026-12-06-24",
-                        "icon": 207,
-                        "color": "#ffd500"
-                    },
-                    {
-                        "pinId": "api-pickup-2026-12-06-25",
-                        "icon": 207,
-                        "color": "#ffd500"
-                    },
-                    {
-                        "pinId": "api-pickup-2026-12-06-26",
-                        "icon": 207,
-                        "color": "#71cb71"
-                    },
-                    {
-                        "pinId": "api-pickup-2026-12-06-27",
+                        "pinId": "api-pickup-2026-12-07-15",
                         "icon": 679,
                         "color": "#7ac6ff"
                     },
                     {
-                        "pinId": "api-pickup-2026-12-06-28",
+                        "pinId": "api-pickup-2026-12-07-16",
+                        "icon": 679,
+                        "color": "#7ac6ff"
+                    },
+                    {
+                        "pinId": "api-pickup-2026-12-07-17",
                         "icon": 207,
                         "color": "#71cb71"
                     },
                     {
-                        "pinId": "api-pickup-2026-12-06-29",
+                        "pinId": "api-pickup-2026-12-07-18",
                         "icon": 207,
                         "color": "#71cb71"
+                    },
+                    {
+                        "pinId": "api-pickup-2026-12-07-19",
+                        "icon": 207,
+                        "color": "#ff1f1f"
+                    },
+                    {
+                        "pinId": "api-pickup-2026-12-07-20",
+                        "icon": 207,
+                        "color": "#ffd500"
+                    },
+                    {
+                        "pinId": "api-pickup-2026-12-07-21",
+                        "icon": 207,
+                        "color": "#71cb71"
+                    },
+                    {
+                        "pinId": "api-pickup-2026-12-07-22",
+                        "icon": 207,
+                        "color": "#b35fb9"
+                    },
+                    {
+                        "pinId": "api-pickup-2026-12-07-23",
+                        "icon": 207,
+                        "color": "#b35fb9"
+                    },
+                    {
+                        "pinId": "api-pickup-2026-12-07-24",
+                        "icon": 207,
+                        "color": "#b35fb9"
+                    },
+                    {
+                        "pinId": "api-pickup-2026-12-07-25",
+                        "icon": 207,
+                        "color": "#71cb71"
+                    },
+                    {
+                        "pinId": "api-pickup-2026-12-07-26",
+                        "icon": 207,
+                        "color": "#71cb71"
+                    },
+                    {
+                        "pinId": "api-pickup-2026-12-07-27",
+                        "icon": 207,
+                        "color": "#71cb71"
+                    },
+                    {
+                        "pinId": "api-pickup-2026-12-07-28",
+                        "icon": 679,
+                        "color": "#7ac6ff"
+                    },
+                    {
+                        "pinId": "api-pickup-2026-12-07-29",
+                        "icon": 207,
+                        "color": "#ffd500"
                     }
                 ],
-                "updatedAt": "2026-12-06T02:01:11+00:00"
+                "updatedAt": "2026-12-07T02:01:11+00:00"
             },
             "datedHistory": [
+                {
+                    "date": "2026-12-06",
+                    "marks": [
+                        {
+                            "pinId": "api-pickup-2026-12-06-0",
+                            "icon": 679,
+                            "color": "#7ac6ff"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-1",
+                            "icon": 207,
+                            "color": "#71cb71"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-2",
+                            "icon": 207,
+                            "color": "#ffd500"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-3",
+                            "icon": 679,
+                            "color": "#7ac6ff"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-4",
+                            "icon": 207,
+                            "color": "#71cb71"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-5",
+                            "icon": 207,
+                            "color": "#71cb71"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-6",
+                            "icon": 679,
+                            "color": "#7ac6ff"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-7",
+                            "icon": 679,
+                            "color": "#7ac6ff"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-8",
+                            "icon": 207,
+                            "color": "#71cb71"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-9",
+                            "icon": 207,
+                            "color": "#71cb71"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-10",
+                            "icon": 679,
+                            "color": "#7ac6ff"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-11",
+                            "icon": 207,
+                            "color": "#ffd500"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-12",
+                            "icon": 207,
+                            "color": "#71cb71"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-13",
+                            "icon": 207,
+                            "color": "#71cb71"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-14",
+                            "icon": 207,
+                            "color": "#71cb71"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-15",
+                            "icon": 207,
+                            "color": "#b35fb9"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-16",
+                            "icon": 679,
+                            "color": "#7ac6ff"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-17",
+                            "icon": 207,
+                            "color": "#71cb71"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-18",
+                            "icon": 207,
+                            "color": "#71cb71"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-19",
+                            "icon": 207,
+                            "color": "#71cb71"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-20",
+                            "icon": 207,
+                            "color": "#71cb71"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-21",
+                            "icon": 679,
+                            "color": "#7ac6ff"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-22",
+                            "icon": 207,
+                            "color": "#71cb71"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-23",
+                            "icon": 207,
+                            "color": "#ffd500"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-24",
+                            "icon": 207,
+                            "color": "#ffd500"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-25",
+                            "icon": 207,
+                            "color": "#ffd500"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-26",
+                            "icon": 207,
+                            "color": "#71cb71"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-27",
+                            "icon": 679,
+                            "color": "#7ac6ff"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-28",
+                            "icon": 207,
+                            "color": "#71cb71"
+                        },
+                        {
+                            "pinId": "api-pickup-2026-12-06-29",
+                            "icon": 207,
+                            "color": "#71cb71"
+                        }
+                    ],
+                    "updatedAt": "2026-12-06T02:01:11+00:00"
+                },
                 {
                     "date": "2026-12-05",
                     "marks": [
@@ -4064,8 +4220,8 @@
                 }
             },
             "apiRecord": {
-                "player": "OZZY",
-                "timeMs": 74747,
+                "player": null,
+                "timeMs": null,
                 "xp": 280
             }
         },
@@ -4914,8 +5070,8 @@
                 }
             },
             "apiRecord": {
-                "player": "OZZY",
-                "timeMs": 90157,
+                "player": null,
+                "timeMs": null,
                 "xp": 360
             }
         },
@@ -5072,8 +5228,8 @@
                 }
             },
             "apiRecord": {
-                "player": "gatt0",
-                "timeMs": 55399,
+                "player": null,
+                "timeMs": null,
                 "xp": 200
             }
         },
@@ -5476,8 +5632,8 @@
                 }
             },
             "apiRecord": {
-                "player": "Игорян",
-                "timeMs": 89144,
+                "player": null,
+                "timeMs": null,
                 "xp": 300
             }
         },
@@ -5700,8 +5856,8 @@
                 }
             },
             "apiRecord": {
-                "player": "2O17",
-                "timeMs": 75151,
+                "player": null,
+                "timeMs": null,
                 "xp": 260
             }
         },
@@ -5912,8 +6068,8 @@
                 }
             },
             "apiRecord": {
-                "player": "Matt",
-                "timeMs": 43274,
+                "player": null,
+                "timeMs": null,
                 "xp": 180
             }
         },
@@ -6472,8 +6628,8 @@
                 }
             },
             "apiRecord": {
-                "player": "OZZY",
-                "timeMs": 95331,
+                "player": null,
+                "timeMs": null,
                 "xp": 380
             }
         },
@@ -6762,8 +6918,8 @@
                 }
             },
             "apiRecord": {
-                "player": "Matt",
-                "timeMs": 69887,
+                "player": null,
+                "timeMs": null,
                 "xp": 260
             }
         },
@@ -7490,8 +7646,8 @@
                 }
             },
             "apiRecord": {
-                "player": "2O17",
-                "timeMs": 141406,
+                "player": null,
+                "timeMs": null,
                 "xp": 520
             }
         },
@@ -7594,8 +7750,8 @@
                 }
             },
             "apiRecord": {
-                "player": "Voronov",
-                "timeMs": 25035,
+                "player": null,
+                "timeMs": null,
                 "xp": 100
             }
         },
@@ -7788,8 +7944,8 @@
                 }
             },
             "apiRecord": {
-                "player": "2O17",
-                "timeMs": 36562,
+                "player": null,
+                "timeMs": null,
                 "xp": 140
             }
         },
@@ -8888,8 +9044,8 @@
                 }
             },
             "apiRecord": {
-                "player": "OZZY",
-                "timeMs": 199795,
+                "player": null,
+                "timeMs": null,
                 "xp": 860
             }
         },
@@ -9148,8 +9304,8 @@
                 }
             },
             "apiRecord": {
-                "player": "Игорян",
-                "timeMs": 50886,
+                "player": null,
+                "timeMs": null,
                 "xp": 180
             }
         },
@@ -9191,8 +9347,8 @@
                 }
             },
             "apiRecord": {
-                "player": "Игорян",
-                "timeMs": 124519,
+                "player": null,
+                "timeMs": null,
                 "xp": 440
             }
         },
@@ -9234,8 +9390,8 @@
                 }
             },
             "apiRecord": {
-                "player": "Игорян",
-                "timeMs": 106737,
+                "player": null,
+                "timeMs": null,
                 "xp": 380
             }
         },
@@ -9464,8 +9620,8 @@
                 }
             },
             "apiRecord": {
-                "player": "OZZY",
-                "timeMs": 40698,
+                "player": null,
+                "timeMs": null,
                 "xp": 160
             }
         },
@@ -9634,8 +9790,8 @@
                 }
             },
             "apiRecord": {
-                "player": "Matt",
-                "timeMs": 33437,
+                "player": null,
+                "timeMs": null,
                 "xp": 120
             }
         },
@@ -9882,8 +10038,8 @@
                 }
             },
             "apiRecord": {
-                "player": "Matt",
-                "timeMs": 67542,
+                "player": null,
+                "timeMs": null,
                 "xp": 260
             }
         },
@@ -10172,8 +10328,8 @@
                 }
             },
             "apiRecord": {
-                "player": "2O17",
-                "timeMs": 52465,
+                "player": null,
+                "timeMs": null,
                 "xp": 200
             }
         },
@@ -176862,8 +177018,278 @@
             "lat": -5983.6767,
             "lng": 3513.6441,
             "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-0",
+            "name": "Collectible 1",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -6032.7735000000002,
+            "lng": 3546.4558000000002,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-1",
+            "name": "Collectible 2",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -7720.0781999999999,
+            "lng": 4565.2169999999996,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-2",
+            "name": "Collectible 3",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -7412.3370000000004,
+            "lng": 2996.3060999999998,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-3",
+            "name": "Collectible 4",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -5838.0991999999997,
+            "lng": 2303.1102999999998,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-4",
+            "name": "Collectible 5",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -6543.6309000000001,
+            "lng": 4550.2640000000001,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-5",
+            "name": "Collectible 6",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -5484.6189999999997,
+            "lng": 4365.8290999999999,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-6",
+            "name": "Collectible 7",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -6959.2568000000001,
+            "lng": 3706.7887999999998,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-7",
+            "name": "Collectible 8",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -6636.5605999999998,
+            "lng": 3016.7997999999998,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-8",
+            "name": "Collectible 9",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -5404.7444999999998,
+            "lng": 3150.7123999999999,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-9",
+            "name": "Collectible 10",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -5970.8716000000004,
+            "lng": 2947.4218000000001,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-10",
+            "name": "Collectible 11",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -6072.7412000000004,
+            "lng": 4214.2543999999998,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-11",
+            "name": "Collectible 12",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -5445.6616000000004,
+            "lng": 3797.4004,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-12",
+            "name": "Collectible 13",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -7536.2178000000004,
+            "lng": 4087.77,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-13",
+            "name": "Collectible 14",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -5468.3212000000003,
+            "lng": 2649.1873000000001,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-14",
+            "name": "Collectible 15",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -6449.0551999999998,
+            "lng": 3823.3279000000002,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-15",
+            "name": "Collectible 16",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -6865.6845000000003,
+            "lng": 4231.0465999999997,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-16",
+            "name": "Collectible 17",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -7098.7808999999997,
+            "lng": 3304.9061000000002,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-17",
+            "name": "Collectible 18",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -5848.9978000000001,
+            "lng": 4583.0063,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-18",
+            "name": "Collectible 19",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -6645.1580000000004,
+            "lng": 3459.8564999999999,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-19",
+            "name": "Collectible 20",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -5663.1796999999997,
+            "lng": 3435.2456000000002,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-20",
+            "name": "Collectible 21",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -6090.6971999999996,
+            "lng": 2570.0545000000002,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-21",
+            "name": "Collectible 22",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -7306.5343999999996,
+            "lng": 3808.3915999999999,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-22",
+            "name": "Collectible 23",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -5816.0973000000004,
+            "lng": 3831.5545000000002,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-23",
+            "name": "Collectible 24",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -6332.2740999999996,
+            "lng": 3189.6889000000001,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-24",
+            "name": "Collectible 25",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -6525.9278999999997,
+            "lng": 4209.4903000000004,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-25",
+            "name": "Collectible 26",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -5653.3467000000001,
+            "lng": 2907.3555999999999,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-26",
+            "name": "Collectible 27",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -5649.7475999999997,
+            "lng": 4104.4675999999999,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-27",
+            "name": "Collectible 28",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -6945.5392000000002,
+            "lng": 3020.4529000000002,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-28",
+            "name": "Collectible 29",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -6263.6347999999998,
+            "lng": 2872.8123999999998,
+            "collectible": false
+        },
+        {
+            "id": "api-pickup-2026-12-07-29",
+            "name": "Collectible 30",
+            "categoryId": "8a7ee749-d7b2-49dd-8c3d-50a49d67a3d4",
+            "note": "Подборка на 07.12.2026",
+            "lat": -5914.6900999999998,
+            "lng": 3240.6424000000002,
+            "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-06T13:03:18+00:00",
+    "metricsUpdatedAt": "2026-12-07T02:01:11+00:00",
     "loadingTips": []
 }
