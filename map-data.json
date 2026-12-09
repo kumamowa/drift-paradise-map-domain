@@ -8062,8 +8062,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "blxxdmvchine",
+                "timeMs": 29704,
                 "xp": 100
             }
         },
@@ -178142,6 +178142,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-09T12:03:45+00:00",
+    "metricsUpdatedAt": "2026-12-09T18:05:09+00:00",
     "loadingTips": []
 }
