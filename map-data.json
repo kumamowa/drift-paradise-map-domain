@@ -9356,8 +9356,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "анонэмбер",
+                "timeMs": 225926,
                 "xp": 860
             }
         },
@@ -178142,6 +178142,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-09T09:02:59+00:00",
+    "metricsUpdatedAt": "2026-12-09T12:03:45+00:00",
     "loadingTips": []
 }
