@@ -7386,8 +7386,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "1jzgte",
+                "timeMs": 68078,
                 "xp": 260
             }
         },
@@ -10258,8 +10258,8 @@
                 }
             },
             "apiRecord": {
-                "player": "NXCTURNAL",
-                "timeMs": 33664,
+                "player": "1jzgte",
+                "timeMs": 31803,
                 "xp": 120
             }
         },
@@ -178568,6 +178568,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-10T02:01:28+00:00",
+    "metricsUpdatedAt": "2026-12-10T05:02:10+00:00",
     "loadingTips": []
 }
