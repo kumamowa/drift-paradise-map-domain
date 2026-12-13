@@ -6008,8 +6008,8 @@
                 }
             },
             "apiRecord": {
-                "player": "mihero",
-                "timeMs": 57830,
+                "player": "DankaKein",
+                "timeMs": 55811,
                 "xp": 200
             }
         },
@@ -179420,6 +179420,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-13T10:14:22+00:00",
+    "metricsUpdatedAt": "2026-12-13T12:14:56+00:00",
     "loadingTips": []
 }
