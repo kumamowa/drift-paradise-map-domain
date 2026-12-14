@@ -6792,8 +6792,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "Salat2000",
+                "timeMs": 71682,
                 "xp": 260
             }
         },
@@ -179846,6 +179846,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-14T02:01:27+00:00",
+    "metricsUpdatedAt": "2026-12-14T12:04:10+00:00",
     "loadingTips": []
 }
