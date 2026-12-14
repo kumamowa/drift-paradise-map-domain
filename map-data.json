@@ -9980,8 +9980,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "assdw",
+                "timeMs": 216767,
                 "xp": 860
             }
         },
@@ -179846,6 +179846,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-14T12:04:10+00:00",
+    "metricsUpdatedAt": "2026-12-14T15:04:54+00:00",
     "loadingTips": []
 }
