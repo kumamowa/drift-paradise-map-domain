@@ -9036,8 +9036,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "Anji",
+                "timeMs": 42885,
                 "xp": 140
             }
         },
@@ -180272,6 +180272,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-15T07:02:28+00:00",
+    "metricsUpdatedAt": "2026-12-15T14:04:50+00:00",
     "loadingTips": []
 }
