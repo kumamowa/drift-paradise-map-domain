@@ -7160,8 +7160,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "2O17",
+                "timeMs": 45198,
                 "xp": 180
             }
         },
@@ -8738,8 +8738,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "2O17",
+                "timeMs": 145884,
                 "xp": 520
             }
         },
@@ -11420,8 +11420,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "2O17",
+                "timeMs": 54807,
                 "xp": 200
             }
         },
@@ -180272,6 +180272,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-15T14:04:50+00:00",
+    "metricsUpdatedAt": "2026-12-15T18:06:28+00:00",
     "loadingTips": []
 }
