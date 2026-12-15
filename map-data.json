@@ -5312,8 +5312,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "2O17",
+                "timeMs": 73195,
                 "xp": 280
             }
         },
@@ -6320,8 +6320,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "mihero",
+                "timeMs": 54816,
                 "xp": 200
             }
         },
@@ -6724,8 +6724,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "2O17",
+                "timeMs": 86796,
                 "xp": 300
             }
         },
@@ -6948,8 +6948,8 @@
                 }
             },
             "apiRecord": {
-                "player": "Salat2000",
-                "timeMs": 71682,
+                "player": "2O17",
+                "timeMs": 67775,
                 "xp": 260
             }
         },
@@ -8010,8 +8010,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "2O17",
+                "timeMs": 72849,
                 "xp": 260
             }
         },
@@ -9036,8 +9036,8 @@
                 }
             },
             "apiRecord": {
-                "player": "Anji",
-                "timeMs": 42885,
+                "player": "2O17",
+                "timeMs": 38331,
                 "xp": 140
             }
         },
@@ -10712,8 +10712,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "2O17",
+                "timeMs": 41426,
                 "xp": 160
             }
         },
@@ -10882,8 +10882,8 @@
                 }
             },
             "apiRecord": {
-                "player": "NXCTURNAL",
-                "timeMs": 32464,
+                "player": "2O17",
+                "timeMs": 32176,
                 "xp": 120
             }
         },
@@ -11130,8 +11130,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "2O17",
+                "timeMs": 70750,
                 "xp": 260
             }
         },
@@ -180272,6 +180272,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-15T18:06:28+00:00",
+    "metricsUpdatedAt": "2026-12-15T22:07:30+00:00",
     "loadingTips": []
 }
