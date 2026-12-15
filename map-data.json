@@ -10882,8 +10882,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "NXCTURNAL",
+                "timeMs": 32464,
                 "xp": 120
             }
         },
@@ -180272,6 +180272,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-15T02:01:11+00:00",
+    "metricsUpdatedAt": "2026-12-15T07:02:28+00:00",
     "loadingTips": []
 }
