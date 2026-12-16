@@ -7316,8 +7316,8 @@
                 }
             },
             "apiRecord": {
-                "player": "2O17",
-                "timeMs": 45198,
+                "player": "1jzgte",
+                "timeMs": 42750,
                 "xp": 180
             }
         },
@@ -9192,8 +9192,8 @@
                 }
             },
             "apiRecord": {
-                "player": "2O17",
-                "timeMs": 38331,
+                "player": "1jzgte",
+                "timeMs": 36736,
                 "xp": 140
             }
         },
@@ -180698,6 +180698,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-16T12:02:48+00:00",
+    "metricsUpdatedAt": "2026-12-16T15:03:48+00:00",
     "loadingTips": []
 }
