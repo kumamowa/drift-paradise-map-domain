@@ -7104,8 +7104,8 @@
                 }
             },
             "apiRecord": {
-                "player": "2O17",
-                "timeMs": 67775,
+                "player": "andy",
+                "timeMs": 66461,
                 "xp": 260
             }
         },
@@ -10552,8 +10552,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "andy",
+                "timeMs": 47584,
                 "xp": 180
             }
         },
@@ -180698,6 +180698,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-16T15:03:48+00:00",
+    "metricsUpdatedAt": "2026-12-16T17:04:26+00:00",
     "loadingTips": []
 }
