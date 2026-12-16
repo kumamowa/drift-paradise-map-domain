@@ -7104,8 +7104,8 @@
                 }
             },
             "apiRecord": {
-                "player": "andy",
-                "timeMs": 66461,
+                "player": "2O17",
+                "timeMs": 64487,
                 "xp": 260
             }
         },
@@ -7316,8 +7316,8 @@
                 }
             },
             "apiRecord": {
-                "player": "1jzgte",
-                "timeMs": 42750,
+                "player": "2O17",
+                "timeMs": 40420,
                 "xp": 180
             }
         },
@@ -9192,8 +9192,8 @@
                 }
             },
             "apiRecord": {
-                "player": "1jzgte",
-                "timeMs": 36736,
+                "player": "2O17",
+                "timeMs": 35321,
                 "xp": 140
             }
         },
@@ -180698,6 +180698,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-16T18:04:37+00:00",
+    "metricsUpdatedAt": "2026-12-16T22:05:51+00:00",
     "loadingTips": []
 }
