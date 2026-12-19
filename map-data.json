@@ -10760,8 +10760,8 @@
                 }
             },
             "apiRecord": {
-                "player": "2O17",
-                "timeMs": 207485,
+                "player": "альтушка",
+                "timeMs": 197654,
                 "xp": 860
             }
         },
@@ -181976,6 +181976,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-19T08:02:38+00:00",
+    "metricsUpdatedAt": "2026-12-19T16:05:07+00:00",
     "loadingTips": []
 }
