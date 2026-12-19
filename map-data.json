@@ -9362,7 +9362,7 @@
                 }
             },
             "apiRecord": {
-                "player": "andy",
+                "player": "фудкортница",
                 "timeMs": 135698,
                 "xp": 520
             }
@@ -11020,7 +11020,7 @@
                 }
             },
             "apiRecord": {
-                "player": "andy",
+                "player": "фудкортница",
                 "timeMs": 47584,
                 "xp": 180
             }
@@ -181976,6 +181976,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-19T16:05:07+00:00",
+    "metricsUpdatedAt": "2026-12-19T22:06:45+00:00",
     "loadingTips": []
 }
