@@ -6092,8 +6092,8 @@
                 }
             },
             "apiRecord": {
-                "player": "анонэмбер",
-                "timeMs": 71293,
+                "player": "2O17",
+                "timeMs": 70767,
                 "xp": 280
             }
         },
@@ -12200,8 +12200,8 @@
                 }
             },
             "apiRecord": {
-                "player": "анонэмбер",
-                "timeMs": 54047,
+                "player": "2O17",
+                "timeMs": 52474,
                 "xp": 200
             }
         },
@@ -182402,6 +182402,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-20T13:02:58+00:00",
+    "metricsUpdatedAt": "2026-12-20T14:03:25+00:00",
     "loadingTips": []
 }
