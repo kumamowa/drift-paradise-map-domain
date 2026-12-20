@@ -8500,8 +8500,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "эльдарханчик",
+                "timeMs": 106763,
                 "xp": 380
             }
         },
@@ -182402,6 +182402,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-20T02:01:12+00:00",
+    "metricsUpdatedAt": "2026-12-20T06:01:25+00:00",
     "loadingTips": []
 }
