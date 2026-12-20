@@ -6092,8 +6092,8 @@
                 }
             },
             "apiRecord": {
-                "player": "2O17",
-                "timeMs": 73195,
+                "player": "анонэмбер",
+                "timeMs": 71293,
                 "xp": 280
             }
         },
@@ -6942,8 +6942,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "анонэмбер",
+                "timeMs": 90972,
                 "xp": 360
             }
         },
@@ -11910,8 +11910,8 @@
                 }
             },
             "apiRecord": {
-                "player": "2O17",
-                "timeMs": 70750,
+                "player": "анонэмбер",
+                "timeMs": 69435,
                 "xp": 260
             }
         },
@@ -182402,6 +182402,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-20T09:01:58+00:00",
+    "metricsUpdatedAt": "2026-12-20T11:02:34+00:00",
     "loadingTips": []
 }
