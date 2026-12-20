@@ -11219,8 +11219,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "Кактус",
+                "timeMs": 119938,
                 "xp": 440
             }
         },
@@ -11262,8 +11262,8 @@
                 }
             },
             "apiRecord": {
-                "player": "3pl",
-                "timeMs": 104312,
+                "player": "Кактус",
+                "timeMs": 99202,
                 "xp": 380
             }
         },
@@ -182402,6 +182402,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-20T06:01:25+00:00",
+    "metricsUpdatedAt": "2026-12-20T09:01:58+00:00",
     "loadingTips": []
 }
