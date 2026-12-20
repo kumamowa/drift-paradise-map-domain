@@ -9518,8 +9518,8 @@
                 }
             },
             "apiRecord": {
-                "player": "фудкортница",
-                "timeMs": 135698,
+                "player": "2O17",
+                "timeMs": 134790,
                 "xp": 520
             }
         },
@@ -182402,6 +182402,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-20T14:03:25+00:00",
+    "metricsUpdatedAt": "2026-12-20T17:04:30+00:00",
     "loadingTips": []
 }
