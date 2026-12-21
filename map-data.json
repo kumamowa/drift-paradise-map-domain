@@ -9972,8 +9972,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "testosterone",
+                "timeMs": 39224,
                 "xp": 140
             }
         },
@@ -11072,8 +11072,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "альтушка",
+                "timeMs": 199549,
                 "xp": 860
             }
         },
@@ -182828,6 +182828,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-21T02:01:12+00:00",
+    "metricsUpdatedAt": "2026-12-21T20:04:44+00:00",
     "loadingTips": []
 }
