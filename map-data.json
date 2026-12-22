@@ -8040,8 +8040,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "2poiпрогрев",
+                "timeMs": 68575,
                 "xp": 260
             }
         },
@@ -12222,8 +12222,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "2poiпрогрев",
+                "timeMs": 70587,
                 "xp": 260
             }
         },
@@ -183254,6 +183254,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-22T11:03:33+00:00",
+    "metricsUpdatedAt": "2026-12-22T14:04:40+00:00",
     "loadingTips": []
 }
