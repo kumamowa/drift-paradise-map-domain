@@ -8196,8 +8196,8 @@
                 }
             },
             "apiRecord": {
-                "player": "2poiпрогрев",
-                "timeMs": 68575,
+                "player": "Yunzeek",
+                "timeMs": 67653,
                 "xp": 260
             }
         },
@@ -9258,8 +9258,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "Yunzeek",
+                "timeMs": 73983,
                 "xp": 260
             }
         },
@@ -11644,8 +11644,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "Yunzeek",
+                "timeMs": 48906,
                 "xp": 180
             }
         },
@@ -12130,8 +12130,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "Yunzeek",
+                "timeMs": 34736,
                 "xp": 120
             }
         },
@@ -12378,8 +12378,8 @@
                 }
             },
             "apiRecord": {
-                "player": "2poiпрогрев",
-                "timeMs": 70587,
+                "player": "Yunzeek",
+                "timeMs": 68033,
                 "xp": 260
             }
         },
@@ -183680,6 +183680,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-23T08:03:04+00:00",
+    "metricsUpdatedAt": "2026-12-23T09:03:16+00:00",
     "loadingTips": []
 }
