@@ -8196,8 +8196,8 @@
                 }
             },
             "apiRecord": {
-                "player": "Yunzeek",
-                "timeMs": 67653,
+                "player": "2O17",
+                "timeMs": 65460,
                 "xp": 260
             }
         },
@@ -11384,8 +11384,8 @@
                 }
             },
             "apiRecord": {
-                "player": "альтушка",
-                "timeMs": 199549,
+                "player": "2O17",
+                "timeMs": 198838,
                 "xp": 860
             }
         },
@@ -11960,8 +11960,8 @@
                 }
             },
             "apiRecord": {
-                "player": "эльдарханчик",
-                "timeMs": 42013,
+                "player": "2O17",
+                "timeMs": 39710,
                 "xp": 160
             }
         },
@@ -12130,8 +12130,8 @@
                 }
             },
             "apiRecord": {
-                "player": "Yunzeek",
-                "timeMs": 34736,
+                "player": "2O17",
+                "timeMs": 31747,
                 "xp": 120
             }
         },
@@ -12378,8 +12378,8 @@
                 }
             },
             "apiRecord": {
-                "player": "Yunzeek",
-                "timeMs": 68033,
+                "player": "2O17",
+                "timeMs": 65570,
                 "xp": 260
             }
         },
@@ -183680,6 +183680,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-23T11:04:03+00:00",
+    "metricsUpdatedAt": "2026-12-23T14:05:08+00:00",
     "loadingTips": []
 }
