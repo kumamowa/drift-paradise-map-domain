@@ -9124,7 +9124,7 @@
                 }
             },
             "apiRecord": {
-                "player": "анонэмбер",
+                "player": "эмбер",
                 "timeMs": 97627,
                 "xp": 380
             }
@@ -184106,6 +184106,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-24T02:01:14+00:00",
+    "metricsUpdatedAt": "2026-12-24T05:02:36+00:00",
     "loadingTips": []
 }
