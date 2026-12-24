@@ -7566,8 +7566,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "эмбер",
+                "timeMs": 91853,
                 "xp": 360
             }
         },
@@ -184106,6 +184106,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-24T18:06:57+00:00",
+    "metricsUpdatedAt": "2026-12-24T22:08:39+00:00",
     "loadingTips": []
 }
