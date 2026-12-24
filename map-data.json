@@ -7724,8 +7724,8 @@
                 }
             },
             "apiRecord": {
-                "player": "лирикатриста",
-                "timeMs": 58441,
+                "player": "Moloko",
+                "timeMs": 54972,
                 "xp": 200
             }
         },
@@ -184106,6 +184106,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-24T13:04:52+00:00",
+    "metricsUpdatedAt": "2026-12-24T18:06:57+00:00",
     "loadingTips": []
 }
