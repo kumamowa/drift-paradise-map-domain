@@ -6872,8 +6872,8 @@
                 }
             },
             "apiRecord": {
-                "player": "Yunzeek",
-                "timeMs": 76117,
+                "player": "Godaar",
+                "timeMs": 74380,
                 "xp": 280
             }
         },
@@ -8720,8 +8720,8 @@
                 }
             },
             "apiRecord": {
-                "player": "Anji",
-                "timeMs": 48292,
+                "player": "Godaar",
+                "timeMs": 42250,
                 "xp": 180
             }
         },
@@ -10298,8 +10298,8 @@
                 }
             },
             "apiRecord": {
-                "player": "альтушка",
-                "timeMs": 135894,
+                "player": "Godaar",
+                "timeMs": 134420,
                 "xp": 520
             }
         },
@@ -12980,8 +12980,8 @@
                 }
             },
             "apiRecord": {
-                "player": "эльдарханчик",
-                "timeMs": 54767,
+                "player": "Godaar",
+                "timeMs": 52876,
                 "xp": 200
             }
         },
@@ -184532,6 +184532,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-25T13:06:36+00:00",
+    "metricsUpdatedAt": "2026-12-25T18:08:27+00:00",
     "loadingTips": []
 }
