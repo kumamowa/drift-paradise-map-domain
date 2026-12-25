@@ -7162,8 +7162,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "Godaar",
+                "timeMs": 63943,
                 "xp": 220
             }
         },
@@ -7722,8 +7722,8 @@
                 }
             },
             "apiRecord": {
-                "player": "эмбер",
-                "timeMs": 91853,
+                "player": "Godaar",
+                "timeMs": 91578,
                 "xp": 360
             }
         },
@@ -9280,8 +9280,8 @@
                 }
             },
             "apiRecord": {
-                "player": "эмбер",
-                "timeMs": 97627,
+                "player": "Godaar",
+                "timeMs": 95502,
                 "xp": 380
             }
         },
@@ -9570,8 +9570,8 @@
                 }
             },
             "apiRecord": {
-                "player": "Yunzeek",
-                "timeMs": 73983,
+                "player": "Godaar",
+                "timeMs": 68369,
                 "xp": 260
             }
         },
@@ -10402,8 +10402,8 @@
                 }
             },
             "apiRecord": {
-                "player": "2O17",
-                "timeMs": 25505,
+                "player": "Godaar",
+                "timeMs": 25349,
                 "xp": 100
             }
         },
@@ -12442,8 +12442,8 @@
                 }
             },
             "apiRecord": {
-                "player": "2O17",
-                "timeMs": 31747,
+                "player": "Godaar",
+                "timeMs": 31386,
                 "xp": 120
             }
         },
@@ -184532,6 +184532,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-25T19:08:40+00:00",
+    "metricsUpdatedAt": "2026-12-25T20:09:00+00:00",
     "loadingTips": []
 }
