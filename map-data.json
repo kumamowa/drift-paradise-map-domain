@@ -8284,8 +8284,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "Godaar",
+                "timeMs": 84148,
                 "xp": 300
             }
         },
@@ -184532,6 +184532,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-25T20:09:00+00:00",
+    "metricsUpdatedAt": "2026-12-25T21:09:37+00:00",
     "loadingTips": []
 }
