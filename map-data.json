@@ -10714,8 +10714,8 @@
                 }
             },
             "apiRecord": {
-                "player": "Паха",
-                "timeMs": 24984,
+                "player": "2O17",
+                "timeMs": 23234,
                 "xp": 100
             }
         },
@@ -12584,8 +12584,8 @@
                 }
             },
             "apiRecord": {
-                "player": "Godaar",
-                "timeMs": 39684,
+                "player": "2O17",
+                "timeMs": 38700,
                 "xp": 160
             }
         },
@@ -12754,8 +12754,8 @@
                 }
             },
             "apiRecord": {
-                "player": "Godaar",
-                "timeMs": 31386,
+                "player": "2O17",
+                "timeMs": 30636,
                 "xp": 120
             }
         },
@@ -185384,6 +185384,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-27T02:01:37+00:00",
+    "metricsUpdatedAt": "2026-12-27T19:09:05+00:00",
     "loadingTips": []
 }
