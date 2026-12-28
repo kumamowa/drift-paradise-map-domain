@@ -12164,8 +12164,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "DROk",
+                "timeMs": 222741,
                 "xp": 860
             }
         },
@@ -185810,6 +185810,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-28T02:01:12+00:00",
+    "metricsUpdatedAt": "2026-12-28T16:07:23+00:00",
     "loadingTips": []
 }
