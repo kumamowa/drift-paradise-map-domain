@@ -8504,8 +8504,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "fluday",
+                "timeMs": 59908,
                 "xp": 200
             }
         },
@@ -186236,6 +186236,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-29T02:01:11+00:00",
+    "metricsUpdatedAt": "2026-12-29T12:05:30+00:00",
     "loadingTips": []
 }
