@@ -11376,8 +11376,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "барон",
+                "timeMs": 39729,
                 "xp": 140
             }
         },
@@ -186662,6 +186662,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-30T20:08:44+00:00",
+    "metricsUpdatedAt": "2026-12-30T23:10:20+00:00",
     "loadingTips": []
 }
