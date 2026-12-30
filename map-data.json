@@ -9288,8 +9288,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "Yunzeek",
+                "timeMs": 69258,
                 "xp": 260
             }
         },
@@ -12476,8 +12476,8 @@
                 }
             },
             "apiRecord": {
-                "player": "snardix",
-                "timeMs": 221083,
+                "player": "Yunzeek",
+                "timeMs": 217333,
                 "xp": 860
             }
         },
@@ -13470,8 +13470,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "Yunzeek",
+                "timeMs": 70487,
                 "xp": 260
             }
         },
@@ -186662,6 +186662,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-30T15:07:09+00:00",
+    "metricsUpdatedAt": "2026-12-30T19:08:29+00:00",
     "loadingTips": []
 }
