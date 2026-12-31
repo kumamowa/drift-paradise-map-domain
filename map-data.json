@@ -10506,8 +10506,8 @@
                 }
             },
             "apiRecord": {
-                "player": "барон",
-                "timeMs": 78777,
+                "player": "Molochnik",
+                "timeMs": 74419,
                 "xp": 260
             }
         },
@@ -12935,8 +12935,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "Molochnik",
+                "timeMs": 124896,
                 "xp": 440
             }
         },
@@ -187088,6 +187088,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2026-12-31T02:01:42+00:00",
+    "metricsUpdatedAt": "2026-12-31T03:02:14+00:00",
     "loadingTips": []
 }
