@@ -13938,8 +13938,8 @@
                 }
             },
             "apiRecord": {
-                "player": "Yunzeek",
-                "timeMs": 70487,
+                "player": "Anji",
+                "timeMs": 70422,
                 "xp": 260
             }
         },
@@ -187940,6 +187940,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2027-01-02T08:02:41+00:00",
+    "metricsUpdatedAt": "2027-01-02T13:04:41+00:00",
     "loadingTips": []
 }
