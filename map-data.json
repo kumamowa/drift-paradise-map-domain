@@ -11650,8 +11650,8 @@
                 }
             },
             "apiRecord": {
-                "player": null,
-                "timeMs": null,
+                "player": "piroshok",
+                "timeMs": 28979,
                 "xp": 100
             }
         },
@@ -187940,6 +187940,6 @@
             "collectible": false
         }
     ],
-    "metricsUpdatedAt": "2027-01-02T02:01:12+00:00",
+    "metricsUpdatedAt": "2027-01-02T07:02:00+00:00",
     "loadingTips": []
 }
